@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task 2</title>
+    <style>
+        .grid{
+            display: grid;
+            grid-template-columns: 2fr 3fr 1fr;
+            grid-template-rows: 250px 250px;
+            gap: 10px;
+        }
+        .box {
+           color: rgb(26, 22, 22);
+           font-size: 30px;
+           display: flex;
+           align-items: center;
+           justify-content: center;
+        }
+        #red{
+            background-color: red;
+            grid-row: span 2;
+        }
+        #yellow{
+            background-color: yellow;
+        }
+        #purple{
+            background-color: blueviolet;
+        }
+        #gray{
+            background-color: gray;
+        }
+        @media (max-width: 576px) {
+            .grid {
+              grid-template-columns: 1fr;
+              grid-template-rows: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="grid">
+        <div class="box" id="red">1</div>
+        <div class="box" id="yellow">2</div>
+        <div class="box" id="purple">3</div>
+        <div class="box" id="gray">4</div>
+    </div>
+</body>
+</html>
